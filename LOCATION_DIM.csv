@@ -1,0 +1,11 @@
+LOCATION_KEY,LOCATION_ID,STORE_NAME,ADDRESS,CITY,STATE,STATE_CODE,ZIP_CODE,COUNTRY,COUNTRY_CODE,REGION,DISTRICT,STORE_TYPE,LATITUDE,LONGITUDE,IS_ACTIVE
+1,L001,Downtown Flagship,123 Main St,New York,New York,NY,10001,United States,US,Northeast,District 1,Flagship,40.7128,-74.006,Y
+2,L002,Westside Mall,456 Sunset Blvd,Los Angeles,California,CA,90028,United States,US,West,District 2,Mall,34.0522,-118.2437,Y
+3,L003,Midtown Hub,789 Peachtree St,Atlanta,Georgia,GA,30308,United States,US,Southeast,District 3,Standard,33.749,-84.388,Y
+4,L004,Lakeshore Express,321 Michigan Ave,Chicago,Illinois,IL,60601,United States,US,Midwest,District 4,Standard,41.8781,-87.6298,Y
+5,L005,Lone Star Store,654 Congress Ave,Austin,Texas,TX,78701,United States,US,South,District 5,Standard,30.2672,-97.7431,Y
+6,L006,Bay Area Outlet,987 Market St,San Francisco,California,CA,94103,United States,US,West,District 2,Outlet,37.7749,-122.4194,Y
+7,L007,Emerald City Shop,246 Pike St,Seattle,Washington,WA,98101,United States,US,Northwest,District 6,Standard,47.6062,-122.3321,Y
+8,L008,Mile High Center,135 16th St Mall,Denver,Colorado,CO,80202,United States,US,Mountain,District 7,Standard,39.7392,-104.9903,Y
+9,L009,Patriot Place,579 Boylston St,Boston,Massachusetts,MA,2116,United States,US,Northeast,District 1,Flagship,42.3601,-71.0589,Y
+10,L010,Sun Valley Store,803 Camelback Rd,Phoenix,Arizona,AZ,85013,United States,US,Southwest,District 8,Standard,33.4484,-112.074,Y

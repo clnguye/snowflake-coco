@@ -1,0 +1,11 @@
+CUSTOMER_KEY,CUSTOMER_ID,FIRST_NAME,LAST_NAME,EMAIL,PHONE,GENDER,AGE,AGE_BAND,SEGMENT,LOYALTY_TIER,REGISTRATION_DATE,IS_ACTIVE
+1,C001,James,Carter,james.carter@email.com,555-0101,Male,34,25-34,Retail,Gold,2021-03-15,Y
+2,C002,Sophia,Martinez,sophia.m@email.com,555-0102,Female,28,25-34,Wholesale,Silver,2020-07-22,Y
+3,C003,Liam,Johnson,liam.j@email.com,555-0103,Male,45,45-54,Retail,Platinum,2019-01-10,Y
+4,C004,Olivia,Williams,olivia.w@email.com,555-0104,Female,22,18-24,Retail,Bronze,2023-05-01,Y
+5,C005,Noah,Brown,noah.b@email.com,555-0105,Male,38,35-44,Wholesale,Gold,2020-11-18,Y
+6,C006,Emma,Davis,emma.d@email.com,555-0106,Female,52,45-54,Retail,Silver,2018-09-30,Y
+7,C007,William,Miller,will.m@email.com,555-0107,Male,29,25-34,Retail,Bronze,2022-02-14,Y
+8,C008,Ava,Wilson,ava.w@email.com,555-0108,Female,61,55+,Wholesale,Platinum,2017-06-05,Y
+9,C009,Benjamin,Moore,ben.m@email.com,555-0109,Male,41,35-44,Retail,Gold,2021-08-20,Y
+10,C010,Isabella,Taylor,isa.t@email.com,555-0110,Female,33,25-34,Retail,Silver,2022-12-01,Y

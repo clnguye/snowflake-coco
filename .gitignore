@@ -1,0 +1,11 @@
+# Cortex Code internal session files
+.cortex/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Credentials / secrets
+*.env
+.env
+credentials.json

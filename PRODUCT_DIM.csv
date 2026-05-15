@@ -1,0 +1,11 @@
+PRODUCT_KEY,PRODUCT_ID,PRODUCT_NAME,CATEGORY,SUB_CATEGORY,BRAND,SKU,UNIT_COST,UNIT_PRICE,MARGIN_PCT,WEIGHT_KG,IN_STOCK,LAUNCH_DATE,IS_ACTIVE
+1,P001,Classic Wireless Mouse,Electronics,Peripherals,TechPro,SKU-1001,17.0,29.99,43.3%,0.12,Y,2022-01-15,Y
+2,P002,Spiral Notebook A5,Stationery,Notebooks,WriteWell,SKU-1002,6.5,14.99,56.6%,0.2,Y,2021-06-01,Y
+3,P003,Ergonomic Office Chair,Furniture,Seating,ComfortCo,SKU-1003,55.0,89.99,38.9%,12.5,Y,2020-03-10,Y
+4,P004,Stainless Steel Water Bottle,Kitchen,Drinkware,HydroMax,SKU-1004,22.0,49.99,56.0%,0.45,Y,2022-08-20,Y
+5,P005,4K Webcam 1080p,Electronics,Cameras,VisionTech,SKU-1005,95.0,199.99,52.5%,0.35,Y,2023-02-14,Y
+6,P006,Mechanical Keyboard TKL,Electronics,Peripherals,TypeMaster,SKU-1006,175.0,349.99,50.0%,0.95,Y,2021-11-05,Y
+7,P007,USB-C Hub 7-in-1,Electronics,Accessories,ConnectAll,SKU-1007,38.0,79.99,52.5%,0.18,Y,2022-05-22,Y
+8,P008,Standing Desk 140cm,Furniture,Desks,ErgoDesk,SKU-1008,245.0,499.99,51.0%,28.0,Y,2021-09-30,Y
+9,P009,Noise-Cancelling Headphones,Electronics,Audio,SoundWave,SKU-1009,62.0,129.99,52.3%,0.28,Y,2023-04-01,Y
+10,P010,Desk Organizer Bamboo,Stationery,Organization,NaturalDesk,SKU-1010,11.0,24.99,56.0%,0.55,Y,2022-07-15,Y
